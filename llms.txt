@@ -1,0 +1,16 @@
+# Odhad nemovitosti z dědictví
+
+> Bezplatný online odhad tržní ceny zděděné nemovitosti v České republice – dům, byt, pozemek i komerční prostory. Odhad od specialistů do 24 hodin, zdarma a nezávazně.
+
+Web provozuje realitní specialista Ladislav Kučala (Praha). Služba je určená dědicům, kteří potřebují znát reálnou tržní hodnotu zděděné nemovitosti pro účely dědického řízení, vyrovnání mezi dědici nebo prodeje.
+
+## Pages
+
+- [Úvodní stránka](/): Formulář pro bezplatný odhad ceny nemovitosti, představení služby, postup, FAQ a kontakt.
+- [Nemovitosti](/nemovitosti): Portfolio realizovaných odhadů a prodejů nemovitostí.
+- [Blog](/blog): Články o dědictví, oceňování nemovitostí, prodeji a daňových otázkách.
+
+## Optional
+
+- [Reference](/#reference): Hodnocení a zkušenosti klientů.
+- [FAQ](/#faq): Časté otázky o odhadech a dědictví nemovitostí.
